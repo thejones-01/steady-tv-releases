@@ -13,6 +13,7 @@ MAC address (from your TV provider).
 
 - **Fire TV:** Home › Find (magnifier) › search **Downloader** › the orange icon by AFTVnews › Get.
 - **Google TV:** Apps › Search for apps › **Downloader** by AFTVnews › Install.
+  Several look-alikes show up; pick the one whose developer is **AFTVnews** (orange icon).
 
 ## 2. Allow Downloader to install apps (one time)
 
@@ -53,9 +54,17 @@ MAC address (from your TV provider).
 ## Updates
 
 Steady TV checks for updates by itself. When one is out it shows **Update available**:
-choose **Install now**. The first time, it asks once to allow Steady TV to install updates
-(same kind of switch as step 2, this time for Steady TV). You can also check any time in
-Settings › **Check for updates**.
+choose **Install now**.
+
+The first time only, it asks permission to install updates:
+1. Choose **Open settings**. The TV shows a list called **Install unknown apps**.
+2. Move down to **Steady TV**, press **OK** to turn it on, then press **Back**.
+   Other apps in that list (such as **Captive Portal Login**, a built-in part of the TV)
+   are not being installed: it's just a list of switches. Leave them off.
+3. Steady TV carries on with the download. The TV then asks **"Do you want to update this app?"**
+   Careful: **Cancel** is highlighted at first. Press **Left** to **Update**, then **OK**.
+
+You can also check any time in Settings › **Check for updates**.
 
 ## Using it
 
