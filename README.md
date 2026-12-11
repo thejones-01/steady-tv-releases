@@ -17,18 +17,14 @@ MAC address (from your TV provider).
 
 ## 2. Allow Downloader to install apps (one time)
 
-**Fire TV**
-1. Settings › My Fire TV › **Developer options**.
-   If you don't see Developer options: Settings › My Fire TV › About, highlight your device name
-   and press OK **7 times**, then go back.
-2. **Install unknown apps** › Downloader › **ON**.
+Easiest: skip this for now. In step 3, when Downloader tries to install Steady TV, the TV
+stops and asks for permission. Choose **Settings**, switch **Downloader** on, press **Back**,
+and the install carries on.
 
-**Google TV**
-1. Settings › Apps › **Security & restrictions** › **Unknown sources**.
-2. Downloader › **ON**.
-
-(If the menus are named slightly differently on your TV, look for "Unknown sources" or
-"Install unknown apps".)
+Only if your TV doesn't ask, turn it on by hand (menu names vary by TV and software version):
+- **Fire TV:** Settings › My Fire TV › Developer options › Install unknown apps › Downloader › ON.
+  No Developer options? Settings › My Fire TV › About, highlight the device name, press OK 7 times.
+- **Google TV:** Settings › Apps › Security & restrictions › Unknown sources › Downloader › ON.
 
 ## 3. Download and install Steady TV
 
@@ -47,8 +43,10 @@ MAC address (from your TV provider).
 
 1. Open **Steady TV** from your apps (Google TV: Apps tab / Your apps; Fire TV: Apps › the
    squares icon). Hold OK on it to move it to the front.
-2. It opens **Settings**. Enter your **portal address** and **MAC address**, then **Save & test**.
-   Serial and Device ID: leave blank unless your provider says otherwise.
+2. It opens **Settings**. Enter your **portal address** and **MAC address**.
+   **Serial number:** if your provider's current app (or box) shows a serial next to the MAC,
+   copy it exactly. Taking a photo of that screen helps. Otherwise leave it blank.
+   Device ID: leave blank. Then press **Save & test**.
 3. Back goes to the TV guide.
 
 ## Updates
