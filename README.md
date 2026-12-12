@@ -68,4 +68,9 @@ You can also check any time in Settings › **Check for updates**.
 
 - **Hold OK** anywhere for the menu (favorites, categories, audio and subtitles, stream info).
 - **Back** never leaves the app; use the **Home** button to exit.
-- Up from the guide reaches the top bar: Search, Favorites, Recent, Categories, Movies & Series, Settings.
+- In the guide, **OK** once shows a silent preview, **OK** again watches the channel.
+- **Back** from a show keeps it playing in the corner. Press **Right** to the end of the guide to find
+  **Back to (show)**, then **OK**.
+- **Back** in the guide goes to the top bar. **Categories** there has Favorites, Recently watched and
+  every category.
+- To put your local channels first: **Settings › Channels to list first** (each TV keeps its own).
