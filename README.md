@@ -67,8 +67,10 @@ You can also check any time in Settings › **Check for updates**.
 ## Using it
 
 - **Hold OK** anywhere for the menu (favorites, categories, audio and subtitles, stream info).
+- Text too small or too big? **Hold OK › Interface size**: Small, Medium, or Large (a bigger TV guide
+  for reading from across the room).
 - **Back** never leaves the app; use the **Home** button to exit.
-- In the guide, **OK** once shows a silent preview, **OK** again watches the channel.
+- In the guide, **OK** once shows a preview, **OK** again watches the channel.
 - **Back** from a show keeps it playing in the corner. Press **Right** to the end of the guide to find
   **Back to (show)**, then **OK**.
 - **Back** in the guide goes to the top bar. **Categories** there has Favorites, Recently watched and
